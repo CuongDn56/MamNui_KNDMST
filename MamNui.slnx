@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/MamNui.API/MamNui.API.csproj" />
+    <Project Path="backend/MamNui.Application/MamNui.Application.csproj" />
+    <Project Path="backend/MamNui.Domain/MamNui.Domain.csproj" />
+    <Project Path="backend/MamNui.Infrastructure/MamNui.Infrastructure.csproj" />
+  </Folder>
+</Solution>
